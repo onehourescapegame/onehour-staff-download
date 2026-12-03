@@ -1,0 +1,9 @@
+ONE HOUR STAFF — PRÉVERSION
+
+Téléchargement : https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.1-preview-20261203/OneHour-Staff-premiere-version-debug.apk
+
+Ouvrir ce lien sur le téléphone, télécharger le fichier APK puis l’ouvrir depuis Téléchargements. Autoriser ponctuellement l’installation depuis le navigateur si Android le demande.
+
+Ne pas désinstaller l’ancienne application : Staff s’installe à côté.
+
+Les envois clients sont désactivés. Welcome attend son nouveau service serveur. Maintenance et les modules complémentaires ne sont pas activés.
