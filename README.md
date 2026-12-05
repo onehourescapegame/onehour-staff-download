@@ -1,19 +1,21 @@
 # One Hour Staff — préversion Android
 
-[Télécharger l’APK v0.9](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.9-preview-20261205/OneHour-Staff-v0.9-caisse-debug.apk)
+[Télécharger l’APK v0.10 Welcome local](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.10-preview-20261206/OneHour-Staff-v0.10-welcome-local-debug.apk)
 
-Ouvrir ce lien depuis le téléphone Android, télécharger puis installer le fichier par-dessus la préversion Staff existante, sans désinstaller. Android 8 ou supérieur.
+Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Même signature debug que v0.9.
 
-La v0.8 reprend les changements Caisse pour Lepeu et Servan : paiement client (partie, joueur supplémentaire ou autre), salle ou Autre sans créneau, CB ou espèces, sortie pour achat et comptage du soir. GM et heure conservés. Commentaire facultatif même avec écart. Comptage sans billets de 100, 200 ou 500 €.
+## Welcome connecté au backoffice local
 
-**Simulation locale uniquement** : fond fictif de 100 € par caisse et Alex comme GM de test. Les CB ne modifient pas les espèces. Essais et brouillons persistent sur le téléphone. « Mes essais sur ce téléphone » permet de relire les écritures fictives. Aucun compte nécessaire pour tester la Caisse ; aucune écriture Caisse envoyée au backoffice.
+Dans Profil et paramètres, utiliser explicitement le backoffice local puis connecter le compte GM de recette fourni en privé. Téléphone et Mac sur le même Wi-Fi, serveurs locaux actifs. Aucun compte ni mot de passe n’est embarqué dans l’APK.
 
-Aucune mise en production. Envois clients désactivés ; Welcome et Maintenance nécessitent les services serveur non déployés. Wiki, checklists, stocks et mises à jour restent en préparation.
+Welcome reprend aujourd’hui/demain, local, salle, créneaux, équipes, paiements/options, langue/commentaires et emails participants. Le proxy de recette lit les disponibilités du calendrier local déjà utilisé par Welcome. Promotions et présentation écran mural du site ne sont pas encore reproduites à l’identique. Sans réponse du calendrier, la disponibilité reste explicitement à confirmer.
 
-43 tests Android réussis, ainsi que 54 contrôles Caisse et 26 Welcome sur MySQL isolé. Signature debug identique à la v0.6. Aucun jeton ni donnée client intégré. Ce dépôt contient les téléchargements publics et leur notice ; les sources de l’application restent privées.
+La connexion utilise HTTPS avec validation du certificat, une autorité de recette publique incluse seulement en debug pour les hôtes locaux prévus. Aucun contournement TLS, aucune clé privée dans l’APK. Les identifiants sont chiffrés sur le téléphone et liés à leur serveur. Les paramètres et URLs de production restent inchangés.
 
-SHA-256 de l’APK : `5c89ad1f788b68ebd6c3a606b6ddc2b7111feac89dbb8a054eb36845a4240420`.
+## Caisse et autres rubriques
 
-La v0.8 compacte le formulaire : boutons Espèces / CB, précision facultative repliée sans perdre son brouillon, aides regroupées, motif et salle côte à côte sur écran large. Contrôles tactiles de 48 dp ; champs empilés sur téléphone étroit.
+La Caisse reste une simulation locale : 100 € fictifs par caisse, Alex/Robin/Sam comme GM fictifs, auteur réel distinct du GM concerné. Actions colorées, alerte de recomptage, précision facultative ouverte pour Autre. Envois clients désactivés ; les autres rubriques restent en préparation ou nécessitent leur service serveur.
 
-La v0.9 ajoute le GM concerné (Alex, Robin, Sam : GM fictifs), conserve séparément l’auteur réel, colore les actions avant le choix de date, renforce le recomptage et ouvre la précision facultative pour le motif Autre. La liste réelle des utilisateurs nécessite le service backoffice non déployé. Toujours aucune mise en production.
+45 tests Android et 20 contrôles HTTPS avec compte GM local réussis. Téléphone physique à valider par l’utilisateur. Aucune mise en production ni migration SQL. Sources privées ; ce dépôt contient uniquement les téléchargements et leur notice publique.
+
+SHA-256 : `eb6cb3e8efe325e9fb5f69b007411ef584d522dc37ceca12dbc5c4d1417f0705`.
