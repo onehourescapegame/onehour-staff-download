@@ -1,25 +1,23 @@
 # One Hour Staff — préversion Android
 
-[Télécharger l’APK v0.12 Welcome sans login](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.12-preview-20261206/OneHour-Staff-v0.12-welcome-direct-debug.apk)
+[Télécharger l’APK v0.14 — nouveau design](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.14-preview-20261206/OneHour-Staff-v0.14-design-debug.apk)
 
-Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Même signature debug que v0.9.
+Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Signature identique aux versions précédentes.
 
-## Welcome connecté au backoffice local
+## Design One Hour harmonisé
 
-Ouvrir directement Welcome : aucun identifiant, mot de passe, compte GM ni réglage de profil requis. La préversion se connecte automatiquement au serveur HTTPS Welcome local du Mac. Téléphone et Mac sur le même Wi-Fi, serveurs locaux actifs. Aucun compte ni mot de passe n’est embarqué dans l’APK.
+Fonds clairs, violet profond et cuivre, titres et polices communs. Chaque rubrique possède un code couleur stable : Photo violet, Welcome sarcelle, Maintenance orange, Mises à jour rose, Caisse vert, Wiki bleu, Checklists prune, Stocks bronze. Les icônes et les libellés restent distincts.
 
-Welcome reprend aujourd’hui/demain, local, salle, créneaux, équipes, paiements/options, langue/commentaires et emails participants. Le proxy de recette lit les disponibilités du calendrier local déjà utilisé par Welcome. La v0.11 affiche le bandeau promotionnel comme le site et remplace la liste par des fiches illustrées par salle, avec créneau courant et créneaux à venir, états et alertes. Présentation native adaptée au téléphone. Sans réponse du calendrier, la disponibilité reste explicitement à confirmer.
+Le logo ramène à l’accueil. Les retours redondants sont supprimés des pages principales ; les retours utiles aux étapes de saisie restent présents. Contrastes, formulaires, fenêtres de dialogue, parcours photo et paramètres harmonisés.
 
-La connexion utilise HTTPS avec validation du certificat, une autorité de recette publique incluse seulement en debug pour les hôtes locaux prévus. Aucun contournement TLS, aucune clé privée dans l’APK. Welcome utilise une session dédiée créée automatiquement ; aucun identifiant ni jeton Staff ne lui est transmis. Les droits Caisse/Maintenance/admin restent protégés. Les paramètres et URLs de production restent inchangés.
+## Test local
 
-## Caisse et autres rubriques
+Welcome s’ouvre directement sans login sur le serveur local du Mac, comme en v0.12. Téléphone et Mac sur le même Wi-Fi, Mac et serveurs locaux actifs requis. Il conserve les fiches par salle, créneaux, alertes, commentaires et saisie des emails dans la base locale.
 
-La Caisse reste une simulation locale : 100 € fictifs par caisse, Alex/Robin/Sam comme GM fictifs, auteur réel distinct du GM concerné. Actions colorées, alerte de recomptage, précision facultative ouverte pour Autre. Envois clients désactivés ; les autres rubriques restent en préparation ou nécessitent leur service serveur.
+La Caisse reste une simulation locale. Les autres rubriques restent des préversions ou des fonctions en préparation. Le service Welcome de production n’est pas encore déployé ; cette publication ne modifie aucun serveur de production. Aucun compte, jeton ou clé privée dans l’APK. TLS vérifié.
 
-52 tests Android et 19 contrôles anonymes HTTPS locaux réussis. Téléphone physique à valider par l’utilisateur. Aucune mise en production ni migration SQL. Sources privées ; ce dépôt contient uniquement les téléchargements et leur notice publique.
+54 tests Android réussis, notamment contraste, petit écran et navigation par le logo. Compilation et signature vérifiées ; téléphone physique à valider par l’utilisateur. Configuration Gradle 6.7.1 / AGP 4.2.2 / SDK 30 / Build Tools 30.0.2 conservée.
 
-SHA-256 : `18a95c739199fc3133b2ac518c1885b72e2d6ea9acce5a03381e48a4e120705f`.
+Sources dans le dépôt privé appli-photo ; ce dépôt contient uniquement les téléchargements et leur notice publique.
 
-Dans la v0.11, chaque créneau change le panneau de sa salle indépendamment des autres. Alertes paiement sur place, anglais, solo Expédition, options payées/vidéo/personnalisation et team building ; accès emails/commentaire, saisie de plusieurs emails validés et dédupliqués. Les sélections survivent à la rotation. Le bandeau promotionnel est informatif : aucun paiement ni remise appliquée par cette préversion.
-
-La v0.12 utilise WelcomeApi.php, limité à Welcome sans login, avec enseigne fixée côté serveur, session distincte, protection de saisie automatique, vérification des réservations et limitation des écritures. L’API Staff authentifiée n’est pas modifiée. Nouvelle API installée uniquement en recette locale, aucune mise en production.
+SHA-256 : `fbb7c385bfe54c74a605d4d97879859aec9529eaa71b13fde014f5b6e129bdd6`.
