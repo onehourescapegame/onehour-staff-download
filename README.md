@@ -1,21 +1,13 @@
 # One Hour Staff — préversion Android
 
-[Télécharger l’APK v0.15](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.15-preview-20261206/OneHour-Staff-v0.15-design-debug.apk)
+[Télécharger l’APK v0.16 — interface précédente restaurée](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.16-preview-20261206/OneHour-Staff-v0.16-retour-interface-debug.apk)
 
-Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Signature identique aux versions précédentes.
+Restaure exactement l’interface et la hiérarchie des informations de la v0.14, avant la refonte v0.15 : cartes d’accueil, titres, espacements et formulaires.
 
-## Style et utilisation
+Installer par-dessus Staff, y compris v0.15, sans désinstaller. Même application et même signature debug ; données et brouillons conservés. Android 8 ou supérieur.
 
-Logo officiel, bandeau sombre, violet profond, cuivre, police Pangram, fond blanc et boutons rectangulaires. Accueil compact et accès directs aux rubriques. Repères de couleur discrets, titres communs et libellés courts, sans slogans. Les rubriques à venir annoncent leur indisponibilité.
+Fonctionnalités inchangées : Caisse en simulation locale ; Welcome sur le serveur HTTPS local du Mac (même Wi-Fi et serveurs locaux actifs requis). Aucun changement ni déploiement en production.
 
-Le logo ramène à l’accueil. Les retours utiles aux étapes de saisie sont conservés. Formulaires Caisse compacts ; essais et brouillons conservés à la mise à jour.
+54 tests Android réussis, compilation et signature vérifiées. Version Android 1.16-staff-preview (code 17).
 
-## Test local
-
-Welcome s’ouvre sans login sur le serveur HTTPS local du Mac. Téléphone et Mac sur le même Wi-Fi, Mac et serveurs locaux actifs requis. La Caisse reste une simulation locale. Les envois clients restent désactivés.
-
-Aucune mise en production. Les services et les protections réseau restent inchangés.
-
-54 tests Android réussis ; compilation et signature vérifiées. Téléphone physique à valider. Gradle 6.7.1, AGP 4.2.2, SDK 30 et Build Tools 30.0.2 conservés.
-
-SHA-256 : `0fc898bf93883acfebbd3d82669ffddb11fc9a04822eb2be428bf8a894097036`.
+SHA-256 : `5aa7548697cc5cbef85d892315b73ebace7cddf0cde6f2da49676b2b01991fe6`.
