@@ -1,13 +1,13 @@
 # One Hour Staff — préversion Android
 
-[Télécharger l’APK v0.16 — interface précédente restaurée](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.16-preview-20261206/OneHour-Staff-v0.16-retour-interface-debug.apk)
+[Télécharger l’APK v0.17 — interface sombre restaurée](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.17-preview-20261206/OneHour-Staff-v0.17-interface-sombre-debug.apk)
 
-Restaure exactement l’interface et la hiérarchie des informations de la v0.14, avant la refonte v0.15 : cartes d’accueil, titres, espacements et formulaires.
+Retour à l’interface sombre d’avant v0.14 : cartes d’accueil, hiérarchie des rubriques, fonds sombres et accents beige.
 
-Installer par-dessus Staff, y compris v0.15, sans désinstaller. Même application et même signature debug ; données et brouillons conservés. Android 8 ou supérieur.
+Installer par-dessus Staff sans désinstaller, y compris v0.15 et v0.16. Même application et même signature debug ; données et brouillons conservés. Android 8 ou supérieur.
 
-Fonctionnalités inchangées : Caisse en simulation locale ; Welcome sur le serveur HTTPS local du Mac (même Wi-Fi et serveurs locaux actifs requis). Aucun changement ni déploiement en production.
+Fonctionnalités et réseau de test conservés : Welcome sur le Mac local sans login (même Wi-Fi et serveurs locaux actifs requis), Caisse en simulation. Aucun changement de TLS ni mise en production.
 
-54 tests Android réussis, compilation et signature vérifiées. Version Android 1.16-staff-preview (code 17).
+54 tests réussis, compilation et signature vérifiées. Version Android 1.17-staff-preview (code 18).
 
-SHA-256 : `5aa7548697cc5cbef85d892315b73ebace7cddf0cde6f2da49676b2b01991fe6`.
+SHA-256 : `7294f28d183ce34580d4a1f4454d4324889bea990181c9f54e8449212d16f4c2`.
