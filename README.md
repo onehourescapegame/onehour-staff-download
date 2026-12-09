@@ -1,13 +1,19 @@
-# One Hour Staff — préversion Android
+# One Hour Staff — APK Android
 
-[Télécharger l’APK v0.17 — interface sombre restaurée](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.17-preview-20261206/OneHour-Staff-v0.17-interface-sombre-debug.apk)
+[Télécharger l’APK v0.18 — Welcome production](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.18-preview-20261209/OneHour-Staff-v0.18-welcome-prod-debug.apk)
 
-Retour à l’interface sombre d’avant v0.14 : cartes d’accueil, hiérarchie des rubriques, fonds sombres et accents beige.
+Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Même application et même signature debug ; données et brouillons conservés. Design sombre v0.17 conservé.
 
-Installer par-dessus Staff sans désinstaller, y compris v0.15 et v0.16. Même application et même signature debug ; données et brouillons conservés. Android 8 ou supérieur.
+1. Ouvrir Profil depuis l’icône en haut à droite.
+2. Se connecter avec son compte backoffice habituel.
+3. Revenir dans Welcome : connexion au backoffice de production, sans dépendance au Mac ni au même Wi-Fi.
 
-Fonctionnalités et réseau de test conservés : Welcome sur le Mac local sans login (même Wi-Fi et serveurs locaux actifs requis), Caisse en simulation. Aucun changement de TLS ni mise en production.
+La connexion est mémorisée avec un token chiffré sur l’appareil ; le mot de passe n’est pas enregistré. Une reconnexion reste nécessaire si le serveur invalide le compte ou le token. Les emails saisis dans Welcome concernent les vraies réservations.
 
-54 tests réussis, compilation et signature vérifiées. Version Android 1.17-staff-preview (code 18).
+La Caisse reste une simulation locale. Envois photo et Slack et modifications Maintenance conservent leurs protections de préversion. Aucun serveur modifié pendant cette publication.
 
-SHA-256 : `7294f28d183ce34580d4a1f4454d4324889bea990181c9f54e8449212d16f4c2`.
+62 tests Android réussis ; service Welcome actif vérifié en HTTPS. Connexion avec le compte réel à valider sur téléphone. Aucun identifiant ni token intégré dans l’APK. Validation TLS normale.
+
+Version Android 1.18-staff-preview (code 19). Gradle 6.7.1, AGP 4.2.2, SDK 30 et Build Tools 30.0.2 conservés.
+
+SHA-256 : `f567f33c1f1e3e4daa30592b37559f8843e54cb6cf46d39e152ac470a95bb01b`.
