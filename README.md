@@ -1,19 +1,17 @@
 # One Hour Staff — APK Android
 
-[Télécharger l’APK v0.18 — Welcome production](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.18-preview-20261209/OneHour-Staff-v0.18-welcome-prod-debug.apk)
+[Télécharger l’APK v0.19 — Caisse partagée](https://github.com/onehourescapegame/onehour-staff-download/releases/download/v0.19-preview-20261209/OneHour-Staff-v0.19-caisse-prod-debug.apk)
 
-Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Même application et même signature debug ; données et brouillons conservés. Design sombre v0.17 conservé.
+Installer par-dessus Staff sans désinstaller, sur Android 8 ou supérieur. Même application, même signature debug et design sombre conservé.
 
-1. Ouvrir Profil depuis l’icône en haut à droite.
-2. Se connecter avec son compte backoffice habituel.
-3. Revenir dans Welcome : connexion au backoffice de production, sans dépendance au Mac ni au même Wi-Fi.
+La Caisse utilise le compte déjà connecté dans Profil et le même service que le backoffice : utilisateurs autorisés, soldes Lepeu/Charonne et Servan/Voltaire, règlements CB ou espèces, achats et comptages du soir. Historique complet, corrections et initialisation réservés aux administrateurs selon les droits serveur. Welcome production reste actif.
 
-La connexion est mémorisée avec un token chiffré sur l’appareil ; le mot de passe n’est pas enregistré. Une reconnexion reste nécessaire si le serveur invalide le compte ou le token. Les emails saisis dans Welcome concernent les vraies réservations.
+Les écritures confirmées sont réelles et partagées avec le site. Les anciens essais et brouillons de simulation ne sont pas envoyés. Les CB ne modifient pas les espèces ; une ligne Caisse ne marque pas une commande client payée.
 
-La Caisse reste une simulation locale. Envois photo et Slack et modifications Maintenance conservent leurs protections de préversion. Aucun serveur modifié pendant cette publication.
+Une confirmation est demandée avant chaque écriture. Si la connexion coupe, Vérifier cette écriture reprend le même identifiant pour éviter un doublon. Brouillons et confirmations isolés par serveur, enseigne et compte.
 
-62 tests Android réussis ; service Welcome actif vérifié en HTTPS. Connexion avec le compte réel à valider sur téléphone. Aucun identifiant ni token intégré dans l’APK. Validation TLS normale.
+Le module Caisse et ses tables doivent être installés côté backoffice. Si le service manque ou refuse le compte, son erreur est affichée sans solde fictif. La lecture des données réelles avec le compte de l’utilisateur reste à valider sur téléphone.
 
-Version Android 1.18-staff-preview (code 19). Gradle 6.7.1, AGP 4.2.2, SDK 30 et Build Tools 30.0.2 conservés.
+67 tests Android réussis avec un transport de recette. Aucune écriture de production effectuée pendant le développement. Aucun serveur ni SQL modifié par cette publication. Même signature debug et TLS normal. Version Android 1.19-staff-preview (code 20).
 
-SHA-256 : `f567f33c1f1e3e4daa30592b37559f8843e54cb6cf46d39e152ac470a95bb01b`.
+SHA-256 : `ca8583549a8c24dba080ae6462597674ab2f7cab477ee05b8403a224380c271a`.
